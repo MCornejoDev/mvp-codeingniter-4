@@ -1,5 +1,5 @@
 # Imagen base con PHP 8.4 y Apache
-FROM php:8.4-apache
+FROM php:8.6-apache
 
 ARG NODE_VERSION=22
 
